@@ -26,3 +26,35 @@ A user powered educational platform with the pay or contribute incentive structu
 
 ##Design
 
+###Topics
+The platform would consists of topics. Every topics has a guru that put the new students into their path, by creating the first lessons, those are free. As the students progress, the complexity of the game grows and the contribution of the guru will weaken. Also some introduction of some instructors, those play a moderator roles might make sense.
+
+###Levels (Dreyfus model)
+I became familiar with the Dreyfus model through the book, called Pragmatic Thinking and Learning. Regarding levels I did not come up with a clear terminology yet, so don't get hanged up. The main levels are the stages of Dreyfus model: Beginner, Advanced Beginner, Competent, Proficient, Expert. Dreyfus recognizes different characteristics how people learn and behave on different stages. For example beginners need strict recipes, while at later stages more flexibility is needed.  
+The implementation of the system starts with the Beginner stage and later it will scale to higher stages.
+
+###Multisensory input, learning by synthesis
+If a material is presented in many different ways, understanding of it will be better and more efficient.  
+Also learning is more efficient by first doing it and later understanding it.  
+
+####Mainstream
+The Mainstream of the beginner level is always free. There are tasks, similar to [hackthissite](https://www.hackthissite.org). First the student tries to achieve the task by itself (learning by synthesis). If the student fails it can access the associated materials in the Sidestream to get more knowledge on the topic.
+####Sidestream
+But this section is not free. The student has to pay for it with in-game credits. It can acquire in-game credits by paying or by contributing. Contribution can take many different forms, the only limit is imagination and the complexity of implementation.  
+The most basic contribution is creating a lesson, the lesson will get into the sidestream so when a user unlocks a sidestream topics it will see the lesson created. If the user payed, it can decide which lesson is the best and so the (real) money will go to the creator. This incentivizes students to create creative, interesting material, like videos, different exercises, teching websites and so on (multisensory input), so they win the competition, get better feedback and more paying user choose to try their lesson, therefore more likely to get the money.  
+
+###Bitcoin
+The author's vision is a world dominated by cryptocurrencies, most likely Bitcoin. It is the only one truly global currency, accessible to anyone in the world. I am looking at the future, not the past, but also introducing traditional currencies and payment methods would invite huge amount of bugs and would make the system unreliable. 
+
+### Learn how to learn and motivation by addiction incentives  
+These psychological advances can be added later on, when more inshights are gained.  
+
+##Early adopters  
+First only one topic opens on only the Beginner level.  
+I recognized the need for technical people in the Bitcoin community, they want to learn programming, beacause of Bitcoin. I am co-authoring the [Bitcoin C# book](https://programmingblockchain.gitbooks.io/programmingblockchain/content/) so SudyForMoney is in a great position to open with the topic of a Bitcoin themed C# programming. It can scale to many other topics and other Dreyfus levels later, after it estabilished itself.  
+
+##Conclusion
+MoneyForStudy has the potential to take a beginner to the level of an expert and get their career on its way on with the connections they will have to build during the process of studying.  
+  
+##References
+[Andy Hunt - Pragmatic Thinking and Learning](https://pragprog.com/book/ahptl/pragmatic-thinking-and-learning)
