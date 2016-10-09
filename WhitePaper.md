@@ -69,7 +69,7 @@ The platform would consists of topics. Every topic has one or multiple gurus tho
 ###Early adopters
 The MVP will kick off with one topic at the Novice Dreyfus level.  
 I discovered the demand for wanting to learn programming in the Bitcoin community. This is not surprising considering nature of Bitcoin as programmable money and the amount of respect people have towards developers there.  
-I am co-authoring the [Bitcoin C# book](https://programmingblockchain.gitbooks.io/programmingblockchain/content/) so StudyForMoney is in a great position to open with the first topic of a Bitcoin themed programming.
+I am co-authoring the [Bitcoin C# book](https://programmingblockchain.gitbooks.io/programmingblockchain/content/) so StudyForMoney is in a great position to open with the first topic of a Bitcoin themed programming tutorial.
 
 ##Conclusion
-MoneyForStudy has the potential to take a novice to the level of an expert and get their career kicked off with the connections and experience they will have to build during course.  
+MoneyForStudy can take a novice to the level of an expert and get their career kicked off with the connections and experience they will have to build during course.  
