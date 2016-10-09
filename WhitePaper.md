@@ -55,6 +55,11 @@ We do know if a material is presented to us in different ways not only our under
 
 Gaining experience is learning by synthesis. MoneyForStudy encourages students to gain experience, on lower Dreyfus stages by teaching and interacting with peers, on higher ones by encouraging participation in real world projects. Knowing how it will be achieved on higher stages is not essential for the MVP.
 
+###[Bitcoin](https://www.youtube.com/watch?v=BXFeTp_k13U)
+
+Bitcoin is a digital currency and a payment network that is expected to revolutionize the world economy. It is the currency of the Internet and the most advanced and global form of money we know today, accessible for anyone in the world.  
+In contrast, using traditional payment systems would automatically lock out the vast majority of human population from participation. The regulations they have to impose on their customers would invite legal and technical problems and the MoneyForStudy platform would inevitably be stifled into regulatory lethargy, just like many others in the sharing economy. The development of our platform should not suffer from bureaucratic overhead. (Looking at you Uber!)
+
 ##Design
 
 ###Topics
@@ -73,12 +78,6 @@ The Mainstream of the beginner level is always free. There are tasks, similar to
 ####Sidestream
 But this section is not free. The student has to pay for it with in-game credits. It can acquire in-game credits by paying or by contributing. Contribution can take many different forms, the only limit is imagination and the complexity of implementation.  
 The most basic contribution is creating a lesson, the lesson will get into the sidestream so when a user unlocks a sidestream topics it will see the lesson created. If the user payed, it can decide which lesson is the best and so the (real) money will go to the creator. This incentivizes students to create creative, interesting material, like videos, different exercises, teching websites and so on (multisensory input), so they win the competition, get better feedback and more paying user choose to try their lesson, therefore more likely to get the money.  
-
-###Bitcoin
-The author's vision is a world dominated by cryptocurrencies, most likely Bitcoin. It is the only one truly global currency, accessible to anyone in the world. I am looking at the future, not the past, but also introducing traditional currencies and payment methods would invite huge amount of bugs and would make the system unreliable. 
-
-### Learn how to learn and motivation by addiction incentives  
-These psychological advances can be added later on, when more inshights are gained.  
 
 ##Early adopters  
 First only one topic opens on only the Beginner level.  
