@@ -66,7 +66,7 @@ In contrast, using traditional payment systems would automatically lock out the 
 ###Topics
 The platform would consists of topics. Every topic has one or multiple gurus those put novices on their path to expertise by creating the first lessons, setting up the topics for the way forward. As students progress, the complexity of the game grows and the ways of contribution are extending. Simultaneously the roles of the gurus are weakening.
 
-##Early adopters
+###Early adopters
 The MVP will kick off with one topic at the Novice Dreyfus level.  
 I discovered the demand for wanting to learn programming in the Bitcoin community. This is not surprising considering nature of Bitcoin as programmable money and the amount of respect people have towards developers there.  
 I am co-authoring the [Bitcoin C# book](https://programmingblockchain.gitbooks.io/programmingblockchain/content/) so StudyForMoney is in a great position to open with the first topic of a Bitcoin themed programming.
