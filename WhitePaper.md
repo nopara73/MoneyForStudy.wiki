@@ -14,6 +14,7 @@ In contrast to other educational solutions, **MoneyForStudy is based on content 
 When someone decides to learn a new skill, like a new programming language, she/he will encounter some obstacles.  
 
 The method it chooses:
+
 1. might be **expensive**,
 2. **not likely to provide any experience**,
 3. might **not be effective**,
