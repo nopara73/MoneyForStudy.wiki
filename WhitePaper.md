@@ -72,7 +72,7 @@ I discovered the demand for wanting to learn programming in the Bitcoin communit
 I am co-authoring the [Bitcoin C# book](https://programmingblockchain.gitbooks.io/programmingblockchain/content/) so StudyForMoney is in a great position to open with the first topic of a Bitcoin themed programming tutorial.
 
 ##Conclusion
-MoneyForStudy can take a novice to the level of an expert and get their career kicked off with the connections and experience they will have to build during course.  
+MoneyForStudy can take a novice to the level of an expert and get their career kicked off with the connections and experience they will have to build during the course.  
 
 ##Support
 In case you would like to fuel me with some coffee and pizza:  
