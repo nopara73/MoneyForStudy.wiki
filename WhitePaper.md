@@ -27,7 +27,7 @@ A user powered educational platform with the pay or contribute incentive structu
 3. The platform also incorporates the teaching of various techniques those teach the users how to learn and think, like S.M.A.R.T. goals, oblique strategies, SQ3R, mindmaps and so on.
 4. The psychology behind addiction, especially the techniques video games are using to engage their players is a powerful toolbox for keeping motivation up.
 
-The question of exactly what learning and motivational strategies to introduce is an open question and requires more study on the subjects. They can be incrementally implemented after the **Minimal Viable Product (MVC)** is delivered.
+The question of exactly what learning and motivational strategies to introduce is an open question and requires more study on the subjects. They can be incrementally implemented after the **Minimal Viable Product (MVP)** is delivered.
 
 ##Background
 
@@ -37,7 +37,7 @@ The question of exactly what learning and motivational strategies to introduce i
 
 According to the Dreyfus brothers a novice learns and behaves differently from an expert. (Surprise!) They identify five stages of skill acquisition: **Novice, Advanced Beginner, Competent, Proficient and Expert**.  
 Novices need recipes, experts work from intuition. Novices do not consider the context, experts do. And everything in between.  
-While there are a lot to talk about this, the takeaway is: depending on what level you are you need different ways to study. These stages are mirrored in MoneyForStudy. In the MVC we aim to implement only the Novice stage. Scaling to higher stages can be achieved later.
+While there are a lot to talk about this, the takeaway is: depending on what level you are you need different ways to study. These stages are mirrored in MoneyForStudy. In the MVP we aim to implement only the Novice stage. Scaling to higher stages can be achieved later.
 
 ###[Multisensory input](https://en.wikipedia.org/wiki/Multisensory_integration)
 ![](https://github.com/nopara73/MoneyForStudy/blob/master/Wiki/Resources/MultiSensoryInput.jpg)  
@@ -49,9 +49,11 @@ We do know if a material is presented to us in different ways not only our under
 
 |Excerpt from [Andy Hunt's Pragmatic Thinking and Learning](https://pragprog.com/book/ahptl/pragmatic-thinking-and-learning)|
 ---
-|And you might already be reaching for synthetic learning more often than you think. When faced with a difficult design problem, or an elusive bug, good programmers generally have an urge to reach for code and build something that they can learn from. That’s R-mode synthesis, as opposed to the L-mode analysis. That’s why we like prototypes and independent unit tests. These give us the opportunity to learn by synthesis—by building.
-In fact, synthesis is such a powerful learning technique that Nicholas Negroponte of the MIT Media Lab suggested in Don’t Dissect the Frog, Build It [Neg94] that to really learn about a frog, traditional dissection is not the way to go. The better way to learn about a frog is to build one. 
-That is, task the students with building a being that has froglike characteristics. It’s a great way to really learn what makes a frog a frog and how frogs are adapted to their particular environment. It’s a perfect example of learning by synthesis.|
+|And you might already be reaching for synthetic learning more often than you think. When faced with a difficult design problem, or an elusive bug, good programmers generally have an urge to reach for code and build something that they can learn from. That’s R-mode synthesis, as opposed to the L-mode analysis. That’s why we like prototypes and independent unit tests. These give us the opportunity to learn by synthesis—by building.|
+|In fact, synthesis is such a powerful learning technique that Nicholas Negroponte of the MIT Media Lab suggested in Don’t Dissect the Frog, Build It [Neg94] that to really learn about a frog, traditional dissection is not the way to go. The better way to learn about a frog is to build one.|
+|That is, task the students with building a being that has froglike characteristics. It’s a great way to really learn what makes a frog a frog and how frogs are adapted to their particular environment. It’s a perfect example of learning by synthesis.|
+
+Gaining experience is learning by synthesis. MoneyForStudy encourages students to gain experience, on lower Dreyfus stages by teaching and interacting with peers, on higher ones by encouraging participation in real world projects. Knowing how it will be achieved on higher stages is not essential for the MVP.
 
 ##Design
 
