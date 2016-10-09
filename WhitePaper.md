@@ -42,7 +42,7 @@ While there are a lot to talk about this, the takeaway is: depending on what lev
 ###[Multisensory input](https://en.wikipedia.org/wiki/Multisensory_integration)
 ![](https://github.com/nopara73/MoneyForStudy/blob/master/Wiki/Resources/MultiSensoryInput.jpg)  
 
-We do know if a material is presented to us in different ways our understanding on it will improve, but also it will retain better. Users are expected to come up more novel and unique ways to present a topic to their peers in order to stand out and win the competition. This is how the multisensory experience materializes in MoneyForStudy.
+We do know if a material is presented to us in different ways not only our understanding on it will be better, but also it will retain better. Users are expected to come up more novel and unique ways to present a topic to their peers in order to stand out and win the competition. This is how the multisensory experience materializes in MoneyForStudy.
 
 ##Design
 
