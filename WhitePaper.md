@@ -56,6 +56,7 @@ We do know if a material is presented to us in different ways not only our under
 Gaining experience is learning by synthesis. MoneyForStudy encourages students to gain experience, on lower Dreyfus stages by teaching and interacting with peers, on higher ones by encouraging participation in real world projects. Knowing how it will be achieved on higher stages is not essential for the MVP.
 
 ###[Bitcoin](https://www.youtube.com/watch?v=BXFeTp_k13U)
+![](https://github.com/nopara73/MoneyForStudy/blob/master/Wiki/Resources/Bitcoin.jpg)
 
 Bitcoin is a digital currency and a payment network that is expected to revolutionize the world economy. It is the currency of the Internet and the most advanced and global form of money we know today, accessible for anyone in the world.  
 In contrast, using traditional payment systems would automatically lock out the vast majority of human population from participation. The regulations they have to impose on their customers would invite legal and technical problems and the MoneyForStudy platform would inevitably be stifled into regulatory lethargy, just like many others in the sharing economy. The development of our platform should not suffer from bureaucratic overhead. (Looking at you Uber!)
