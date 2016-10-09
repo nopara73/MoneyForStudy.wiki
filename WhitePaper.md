@@ -4,10 +4,10 @@ A User Powered Educational Platform
 **Author:** [nopara73](https://github.com/nopara73)  
 **Email:** adam.ficsor73@gmail.com  
 
-**Abstract.** An educational platform where users either have to **pay or contribute to access new materials** enables participation to everyone, regardless of financial background.  
+**ABSTRACT.** An educational platform where users either have to **pay or contribute to access new materials** enables participation to everyone, regardless of financial background.  
 When a user chose to pay for a material that is created by an other user, **the creator gets payed**. As consequence not only beginners, but experts are incentivized to join the platform and create more material in the hope of financial compensation.  
 Users are not directly **paying for** specific materials, but rather for **a group of materials those are presenting the same topic**. The user then can choose which material it liked the most, so which creator should get its money. This competition guarantees an always growing quality of the materials.  
-In contrast to other educational solutions, MoneyForStudy relies on content creation by its users, here students are not isolated islands.  
+In contrast to other educational solutions, **MoneyForStudy is based on content creation by its users**, here students are not isolated islands.  
 
 ##Introduction
 
