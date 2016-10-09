@@ -22,10 +22,10 @@ The method it chooses:
 
 A user powered educational platform with the pay or contribute incentive structure solves the first two problem, applying the relevant psychology behind the learning and video game addiction solves the remaining ones:
 
-1. With the pay or contribute incentive structure participation will be just as expensive as the user can afford it to be. Better, the user can profit right away by teaching.  
+1. With the pay or contribute incentive structure participation will be just as expensive as the user can afford it to be. Better, the user can profit right away by teaching others.  
 2. By contributing the user gains experience. As it progresses further it will be able to act more freely. At later stages it would be even possible to incentivize them to contribute to real projects, to team up, start new projects, hiring lower level users for easy, robotic tasks or higher level users for more difficult tasks, start making money with the new skills they are learning and get rewarded in the platform for it.
-3. The platform also incorporates the teaching of various techniques those teach the students how learn and think, like S.M.A.R.T. goals, oblique strategies, SQ3R, mindmaps and so on. What techniques and strategies to introduce is an open question and requires more study on the subject.  
-4. Utilizing the psychology behind addiction, especially concentrating on the techniques video games are using to engage their players can help engaging users. These concepts can be incrementally introduced at later.
+3. The platform also incorporates the teaching of various techniques those teach the users how to learn and think, like S.M.A.R.T. goals, oblique strategies, SQ3R, mindmaps and so on. What techniques and strategies to introduce is an open question and requires more study on the subject.  
+4. The psychology behind addiction, especially the techniques video games are using to engage their players is a powerful toolbox for keeping motivation up. These concepts can be incrementally introduced at later.
 
 ##Design
 
