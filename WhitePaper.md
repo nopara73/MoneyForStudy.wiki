@@ -39,6 +39,11 @@ According to the Dreyfus brothers a novice learns and behaves differently from a
 Novices need recipes, experts work from intuition. Novices do not consider the context, experts do. And everything in between.  
 While there are a lot to talk about this, the takeaway is: depending on what level you are you need different ways to study. These stages are mirrored in MoneyForStudy. In the MVC we aim to implement only the Novice stage. Scaling to higher stages can be achieved later.
 
+###[Multisensory input](https://en.wikipedia.org/wiki/Multisensory_integration)
+![](https://github.com/nopara73/MoneyForStudy/blob/master/Wiki/Resources/MultiSensoryInput.jpg)  
+
+We do know if a material is presented to us in different ways our understanding on it will improve, but also it will retain better. Users are expected to come up more novel and unique ways to present a topic to their peers in order to stand out and win the competition. This is how the multisensory experience materializes in MoneyForStudy.
+
 ##Design
 
 ###Topics
