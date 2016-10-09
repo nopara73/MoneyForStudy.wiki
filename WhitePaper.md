@@ -27,7 +27,17 @@ A user powered educational platform with the pay or contribute incentive structu
 3. The platform also incorporates the teaching of various techniques those teach the users how to learn and think, like S.M.A.R.T. goals, oblique strategies, SQ3R, mindmaps and so on.
 4. The psychology behind addiction, especially the techniques video games are using to engage their players is a powerful toolbox for keeping motivation up.
 
-The question of exactly what learning and motivational strategies to introduce is an open question and requires more study on the subjects. They can incrementally implemented after the minimal viable product is delivered.
+The question of exactly what learning and motivational strategies to introduce is an open question and requires more study on the subjects. They can be incrementally implemented after the **Minimal Viable Product (MVC)** is delivered.
+
+##Background
+
+### [Dreyfus model of skill acquisition](https://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition)
+
+![](https://github.com/nopara73/MoneyForStudy/blob/master/Wiki/Resources/NoviceExpert.jpg)  
+
+According to the Dreyfus brothers a novice learns and behaves differently from an expert. (Surprise!) They identify five stages of skill acquisition: **Novice, Advanced Beginner, Competent, Proficient and Expert**.  
+Novices need recipes, experts work from intuition. Novices do not consider the context, experts do. And everything in between.  
+While there are a lot to talk about this, the takeaway is: depending on what level you are you need different ways to study. These stages are mirrored in MoneyForStudy. In the MVC we aim to implement only the Novice stage. Scaling to higher stages can be achieved later.
 
 ##Design
 
