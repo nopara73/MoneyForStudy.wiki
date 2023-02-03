@@ -73,8 +73,3 @@ I am co-authoring the [Bitcoin C# book](https://programmingblockchain.gitbooks.i
 
 ##Conclusion
 MoneyForStudy can take a novice to the level of an expert and get their career kicked off with the connections and experience they will have to build during the course.  
-
-##Support
-In case you would like to fuel me with some coffee and pizza:  
-![](https://github.com/nopara73/MoneyForStudy/blob/master/Wiki/Resources/DonationQr.png)  
-[1AMCmBcrDdC3E5JVQGfiU2ZS51VVGmyvGD](https://www.smartbit.com.au/address/1AMCmBcrDdC3E5JVQGfiU2ZS51VVGmyvGD)
